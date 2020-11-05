@@ -1,0 +1,1 @@
+This will be the process for all that happens in this project.
