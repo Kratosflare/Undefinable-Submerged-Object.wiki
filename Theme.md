@@ -1,6 +1,6 @@
-adfbaefbwerbewr4yukmuuujnu
-asdfmovive
-These are the wads that support the theme
+This map themes around the story of a player sent on a mission to investigate a space orb that crash landed on a distant naval base and sank it to the bottom of the ocean!
+It reveals areas of a destroyed base underwater that the player must investigate through to retrieve it. However, they're not alone! These hostile waters have both enemy soldiers who seek to retrieve and weaponize the orb for their gain in world domination and dangerous underwater life protecting their newfound home from invaders. It keeps the player on edge and explore through how the naval base and salvage it for what's left of it to progress through the level. For the sake of humanity, the player must get to the orb and find out what it is or what it does before it gets into the wrong hands.
+These are the wads that support the theme.
 ![Water](https://user-images.githubusercontent.com/55363044/98287197-a4fd7300-1f6a-11eb-8d7d-1af24a99647f.png)
 ![ResidueLiquid](https://user-images.githubusercontent.com/55363044/98287199-a5960980-1f6a-11eb-9a4a-a08d09465f4e.png)
 ![BigBlue](https://user-images.githubusercontent.com/55363044/98287558-235a1500-1f6b-11eb-9384-f5a7569bd0c4.png)
