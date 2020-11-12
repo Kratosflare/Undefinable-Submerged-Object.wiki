@@ -1,1 +1,2 @@
-Video diagram
+# Bubble diagram
+![](https://www.draw.io/#Wb!bqOInI48okGjxLRYNnyPYybBO43Yyl1IlHt65rmJGNZ56hb-N14eSqLIMZPlQS9q%2F01QDVAEBY2RMSR2WJ2TNBZP6TTEOPPJDXK)
