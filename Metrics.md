@@ -1,4 +1,7 @@
 # How many Quake units tall and wide is your player?
+
+X:32, Y:32, Z:56
+
 # How many Quake units for your narrowest path you want to use?
 # How wide is the standard path?
 # How wide are doorways?
