@@ -5,7 +5,7 @@ Player width(X): 32 units.
 
 # How many Quake units for your narrowest path you want to use?
 
-I need the narrow path to be noticeably different from the standard path. I've noticed that it feels noticeably narrow when going through the path at half the original. Where the standard path will be 160 quake units wide, the narrow paths will half at 80 units.
+I need the narrow path to be noticeably different from the standard path. I've noticed that it feels noticeably narrow when going through the path at half the original where the standard path will be 160 quake units wide, the narrow paths will half at 80 units.
 
 # How wide is the standard path?
  
@@ -24,17 +24,20 @@ Cover is meant to peek the left and right sides, but not be able to jump over. A
 Standard jump up is at 32 Quake units tall.
 
 # How far is a standard jump forward (should feel natural and easy)
-check
+
+16-64 units of distance. Most jumps forward are 64 units to feel like an easy to make jump
 
 # How far is a difficult jump forward (used sparingly or never)
-check
+
+112 units of distance.
 
 # How tall is your stair step height?
-check
+
+32 units.
 
 # What is the max angle of a ramp you want to use?
 
-180 degrees
+90-180 degrees. The 180 degrees are used for flipping the ramp to its opposite side
 
 # How tall are ceilings in a basic hallway / room?
 
@@ -42,17 +45,17 @@ check
 
 # How tall are ceilings in a confined hallway / small room?
 
-around twice the player's height. Around 112 units
+112 units. I aimed to be around twice the player's height.
 
 # How long is a short hallway / small room?
 
-480 units = small room
+480 units = small room length
 
 # How long is a long hallway / big room?
 
-1696  = big room
+1696 units  = big room length
 
-# Youtube Video
+# YouTube Video
 
 ![2020-11-30 (2)](https://user-images.githubusercontent.com/55363044/100669912-b5afc780-3323-11eb-94c2-ae1d52b08d36.png)
 [Video](https://youtu.be/CzIVe22jKo4)
