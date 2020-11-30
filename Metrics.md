@@ -1,15 +1,15 @@
 # How many Quake units tall and wide is your player?
 
-Height(Y):32 units 
-Width(X): 32 units.
+Player height(Y): 32 units 
+Player width(X): 32 units.
 
 # How many Quake units for your narrowest path you want to use?
 
-I need the narrow path to be noticeably different from the standard path. I've noticed that if feels noticeably narrow when going through the path at half the original. Where the standard path will be 160 quake units wide, the narrow paths will half at 80 units.
+I need the narrow path to be noticeably different from the standard path. I've noticed that it feels noticeably narrow when going through the path at half the original. Where the standard path will be 160 quake units wide, the narrow paths will half at 80 units.
 
 # How wide is the standard path?
  
-160 quake units to feel like a path that knows where it's going.
+160 quake units to feel like a path that knows where it's going. Nothing over the top past its intention.
 
 # How wide are doorways?
 
@@ -17,15 +17,16 @@ Doors are 80 quake units each, totaling doorways as 160 units in width. The inte
 
 # What is the height and width of standard cover?
 
-Cover is meant to peek the left and right sides, but not be able to jump over. As such, they are
+Cover is meant to peek the left and right sides, but not be able to jump over. As such, they are about the size of the player but slightly higher, capping at 64 units for length and width.
 
 # How tall is a standard jump up?
-check
+
+Standard jump up is at 32 Quake units tall.
 
 # How far is a standard jump forward (should feel natural and easy)
 check
 
-# How far is a difficult jump forward (used sparingly or never)\
+# How far is a difficult jump forward (used sparingly or never)
 check
 
 # How tall is your stair step height?
@@ -41,11 +42,11 @@ check
 
 # How tall are ceilings in a confined hallway / small room?
 
-around twice the player's height.
+around twice the player's height. Around 112 units
 
 # How long is a short hallway / small room?
 
-480 = small room
+480 units = small room
 
 # How long is a long hallway / big room?
 
