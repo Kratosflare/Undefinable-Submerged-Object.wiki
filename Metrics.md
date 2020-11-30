@@ -1,17 +1,46 @@
 # How many Quake units tall and wide is your player?
 
-X:32, Y:32, Z:56
+Height(Y):32 units 
+Width(X): 32 units.
 
 # How many Quake units for your narrowest path you want to use?
+
+I need the narrow path to be noticeably different from the standard path. I've noticed that if feels noticeably narrow when going through the path at half the original. Where the standard path will be 160 quake units wide, the narrow paths will half at 80 units.
+
 # How wide is the standard path?
+ 
+160 quake units to feel like a path that knows where it's going.
+
 # How wide are doorways?
+
+Doors are 80 quake units each, totaling doorways as 160 units in width. The intention is to have the doors open, but appear slightly jammed to not go in all the way. It's easy visual cue for the player to know which locations they've been to.
+
 # What is the height and width of standard cover?
+
+Cover is meant to peek the left and right sides, but not be able to jump over. As such, they are
+
 # How tall is a standard jump up?
+check
+
 # How far is a standard jump forward (should feel natural and easy)
-# How far is a difficult jump forward (used sparingly or never)
+check
+
+# How far is a difficult jump forward (used sparingly or never)\
+check
+
 # How tall is your stair step height?
+check
+
 # What is the max angle of a ramp you want to use?
 # How tall are ceilings in a basic hallway / room?
 # How tall are ceilings in a confined hallway / small room?
+
+around twice the player's height.
+
 # How long is a short hallway / small room?
+
+480 = small room
+
 # How long is a long hallway / big room?
+
+1696  = big room
