@@ -32,7 +32,13 @@ check
 check
 
 # What is the max angle of a ramp you want to use?
+
+180 degrees
+
 # How tall are ceilings in a basic hallway / room?
+
+256 Quake Units
+
 # How tall are ceilings in a confined hallway / small room?
 
 around twice the player's height.
