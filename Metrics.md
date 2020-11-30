@@ -33,15 +33,15 @@ Standard jump up is at 32 Quake units tall.
 
 # How tall is your stair step height?
 
-32 units.
+16 units of height. This was a perfect height because any level above it would be too high and any unit below it wouldn't have the player grasp the feeling of going up stairs when on them.
 
 # What is the max angle of a ramp you want to use?
 
-90-180 degrees. The 180 degrees are used for flipping the ramp to its opposite side
+90-180 degrees. The 180 degrees are used for flipping the ramp to its opposite side. 90 degrees gave it the upward slope I would need for the map design.
 
 # How tall are ceilings in a basic hallway / room?
 
-256 Quake Units
+256 Quake Units.
 
 # How tall are ceilings in a confined hallway / small room?
 
@@ -49,11 +49,11 @@ Standard jump up is at 32 Quake units tall.
 
 # How long is a short hallway / small room?
 
-480 units = small room length
+480 units was an understandable small room length so it can have the player be introduced to one to two elements in a comfortable setting.
 
 # How long is a long hallway / big room?
 
-1696 units  = big room length
+1696 units I felt was a good size for a big room as it can set up engaging combat areas.
 
 # YouTube Video
 
