@@ -1,7 +1,7 @@
 # How many Quake units tall and wide is your player?
 
-Player height(Y): 32 units 
-Player width(X): 32 units.
+Player height: 56 units 
+Player width: 32 units.
 
 # How many Quake units for your narrowest path you want to use?
 
