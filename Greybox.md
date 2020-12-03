@@ -4,4 +4,6 @@ I first started completing the floors of the level. Doing so, I can get a feel f
 
 # Youtube Video
 
+![USO Greybox](https://user-images.githubusercontent.com/55363044/101093904-299adb80-3581-11eb-8c09-b1ae868aae14.png)
+
 https://youtu.be/5l95-AaMR2Q
