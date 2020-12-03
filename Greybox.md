@@ -6,3 +6,5 @@ made one wall of the height as a template
 
 I alternated between walls and ceilings.
 walls were easier
+boundaries
+ created elevator
