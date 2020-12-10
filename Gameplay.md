@@ -15,3 +15,4 @@ The main premise is the player fights through enemies with the nailgun and comes
 ![Thumbnail](https://user-images.githubusercontent.com/55363044/101795475-922c1000-3acd-11eb-99a6-324fcbc4af29.png)
 
 [Video link to gameplay](https://youtu.be/ODnqksOyg54)
+Quick mention: I've accidentally called the zombies spawners when they are actually the ranged enemies.
