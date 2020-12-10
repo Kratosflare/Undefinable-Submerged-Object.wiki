@@ -9,5 +9,8 @@ Shrinking and repositioning
 
 train leading to the main deck was great to put into so I can make another section above another one.
 
+# Youtube Video
+
+![Thumbnail](https://user-images.githubusercontent.com/55363044/101795475-922c1000-3acd-11eb-99a6-324fcbc4af29.png)
 
 [Video link to gameplay](https://youtu.be/ODnqksOyg54)
