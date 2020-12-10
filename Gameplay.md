@@ -1,1 +1,14 @@
 This is the gameplay.
+
+
+
+
+I had to adjust the size of the area becuase I needed it to be encased in water and the bounds of the map were to its limits
+
+
+I also fused the boiler room and engine room together
+
+Shrinking and repositioning
+ I liked how I used the triggers and trigger counters for the enemies. I didn't want th player to just walk up to the dogs and take them out. The counter was pretty cool tool to use because I  made the brig feel like a prison the player had to fight through.
+
+train leading to the main deck was great to put into so I can make another section above another one.
