@@ -1,5 +1,6 @@
-For the gameplay, I had to adjust majority of the size of the area because I needed it to be encased in water and the bounds of the map were to its limits
+For the gameplay, I had to adjust majority of the size of the area because I needed it to be later encased in water and the bounds of the map were to its limits. While I had to resize most of it, a lot of structures had to be moved a bit as a result.
 
+The process was excruciatingly long and I had to figure out a way to connect
 
 I also fused the boiler room and engine room together
 
