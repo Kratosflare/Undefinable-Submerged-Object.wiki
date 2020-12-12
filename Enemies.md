@@ -16,6 +16,8 @@ Rotting fish
 
 ![](https://static.wikia.nocookie.net/quake/images/d/df/Rotfish.PNG/revision/latest/scale-to-width-down/542?cb=20120401143710)
 
+rottweiler
+
 # Heavies
 
 Army enforcers
