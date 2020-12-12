@@ -3,5 +3,7 @@ This is the playtesting section. It's essentially used to gauge how my map works
 # Playtest 1: 12/10/2020
 
 * clarity in key doors and pathways
+* "The silver key door could have been clearer"
 * consistently rising in difficulty, but still too easy(maybe weaponry caused it?)
 * needs end zone
+
