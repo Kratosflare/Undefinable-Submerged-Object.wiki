@@ -34,3 +34,5 @@ Parts of the area were easy to get through. I think maybe the weaponry caused th
 
 Playtests didn't know how the level ends and even if the end door wasn't there, there wasn't much of a cue that it was the end. That I have to do now.
 
+# Playtest 2: 12/17/2020
+
