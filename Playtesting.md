@@ -2,9 +2,35 @@ This is the playtesting section. It's essentially used to gauge how my map works
 
 # Playtest 1: 12/10/2020
 
+
 * clarity in key doors and pathways
+
+4. I was able to know where to go next throughout the map.
+
+yes: 1
+kind of: 0
+no: 0
+I got lost once: 1
+
+The frequency shows I need to have the map layout show a few noticeable landmarks so the player has an easier time to go the right path. I could also lock a few rooms and have them go to each unlocked room to reach another to prompt exploration.
+
+
+
 * "The silver key door could have been clearer"
-* consistently rising in difficulty, but still too easy(maybe weaponry caused it?)
-* needs end zone
+
+I learned the locked key doors were easy to find, but the place to look for the key, even if it was secret, was not. Perhaps there needs to be more hints to the hidden key room than a wall in a different color.
+
+
+* consistently rising in difficulty, but still too easy
+
 
 ![download (1)](https://user-images.githubusercontent.com/55363044/101975267-c48a5a00-3c00-11eb-891a-9fbc45032a93.png)
+
+
+Parts of the area were easy to get through. I think maybe the weaponry caused this to happen along with a sort of linear approach to the area. In other words, they move in one path and don't have that much options for flanking.
+
+
+* needs an end zone
+
+Playtests didn't know how the level ends and even if the end door wasn't there, there wasn't much of a cue that it was the end. That I have to do now.
+
