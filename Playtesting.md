@@ -38,7 +38,15 @@ Playtests didn't know how the level ends and even if the end door wasn't there, 
 
 This is the 2nd playtesting section. It's essentially gauging how my map works and plays through other people playing them that's catalogued in dated entries. The playtests help me find any frequencies in what the map "Undefined Submerged Object" brings about, good or bad. The testers fill out  a form after completing the level, expressing their experiences in areas within it. In this playtest, it will be similar to the previous one, but the results will be compared between both to see relevant changes or consistencies for the map's design.
 
+![Pacing](https://user-images.githubusercontent.com/55363044/102563031-0a7e6c80-409e-11eb-8250-2d7204697f51.png)
 
+Comparing the different playtests, there's been an increase in testers knowing about the map consistently rising in difficulty. This means most of them feel fairly challenged when playing, which is good to have because it shows the map became more engaging to play.
 
-There's been an increase in testers knowing about the map rising in difficulty
-People are getting lost more.
+![Lost](https://user-images.githubusercontent.com/55363044/102563042-10744d80-409e-11eb-915d-a5bf892085a9.png)
+
+It seems the players are having a difficult time orienting themselves to my map more than the previous playtest. The problem tends to pop up around the beginning with finding a key to a door in order to progress. They'd immediately ignore the secret room to the key. I might need to provide more clarity for where the key is so they won't continuously search for it or abandon the hidden key in general and find a better way to open the door to the next area.
+
+I think the priorities I need to focus more on are:
+
+* Player Navigation through the map.
+* Clarity in choices and abilities given while in the map.
