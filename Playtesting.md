@@ -36,3 +36,9 @@ Playtests didn't know how the level ends and even if the end door wasn't there, 
 
 # Playtest 2: 12/17/2020
 
+This is the 2nd playtesting section. It's essentially gauging how my map works and plays through other people playing them that's catalogued in dated entries. The playtests help me find any frequencies in what the map "Undefined Submerged Object" brings about, good or bad. The testers fill out  a form after completing the level, expressing their experiences in areas within it. In this playtest, it will be similar to the previous one, but the results will be compared between both to see relevant changes or consistencies for the map's design.
+
+
+
+There's been an increase in testers knowing about the map rising in difficulty
+People are getting lost more.
