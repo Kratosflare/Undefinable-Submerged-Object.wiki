@@ -1,8 +1,4 @@
-Below is the video link to the walkthrough video of "Undefined Submerged Object"
-
-
-
-
+Below is the video link to the walkthrough video of "Undefined Submerged Object." It has been a strenuous effort in creating the map. I've needed to revise and restructure of multiple areas more than once to fit the gameplay of the whole map. Making the map made me realize some of my preferences for games and frequent mistakes I've made in other maps. These connections I've discovered definitely helped me see what I need to improve on in my journey into map making. The theming was the best part of the project. I was able to create an immersive atmosphere with the game's physics that I didn't think to do before and I loved that I took that risk into doing it.
 
 ![2020-12-21 (2)](https://user-images.githubusercontent.com/55363044/102834949-fcd92780-43ba-11eb-9dca-d7ad4ebb60c6.png)
 
